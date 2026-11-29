@@ -29,8 +29,8 @@
 - [x] **Phase 4A — Specialist Audits & Remediation** (`security-auditor`, `accessibility-auditor`, `web-performance-auditor`, `test-engineer`, `composer audit`)
 - [x] **Phase 4A — Chrome DevTools Verification** (15/15 routes verified at Desktop `1440x900` & Mobile `390x844`: 0 console errors, 0 failed requests, 0 broken images, 0 horizontal overflow)
 - [x] **Phase 4A — Vercel Production Hardening & Local Git Commits** (`vercel.json`, `.vercelignore`, secret hygiene verified)
-- [ ] **Phase 4B — Push to GitHub, Deploy to Vercel & Verify Production Endpoints/Sessions**
+- [x] **Phase 4B — Push to GitHub, Deploy to Vercel & Verify Production Endpoints/Sessions** (Live & verified at `https://alva-resto-silog-house.vercel.app`)
 
-## Phase 5: Class Defense Presentation & Documentation
-- [ ] Write ADRs & update root `README.md`
-- [ ] Build interactive HTML class defense deck
+## Phase 5: Final Documentation & Wrap-Up
+- [x] Create root `README.md` for instructor review (overview, live URL, core features, tech stack, folder structure, local setup)
+- [x] Final project documentation wrap-up complete (presentation deck skipped per project decision)
