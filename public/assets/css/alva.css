@@ -1,0 +1,89 @@
+/* Alva Resto Design System Tokens & Utilities (WCAG 2.2 AA hardened) */
+:root {
+    --alva-black: #000000;
+    --alva-charcoal: #14110F;
+    --alva-amber: #F59E0B;
+    --alva-amber-light: #FBBF24;
+    --alva-amber-dark: #92400E;
+    --alva-cream: #FAF5EB;
+    --alva-espresso: #2C1A12;
+    --alva-surface: #FFFFFF;
+    --alva-border: #E7DEC8;
+
+    --font-display: 'Playfair Display', Georgia, serif;
+    --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+html {
+    scroll-padding-top: 88px;
+}
+
+body {
+    font-family: var(--font-sans);
+    background-color: var(--alva-cream);
+    color: var(--alva-espresso);
+}
+
+.font-display {
+    font-family: var(--font-display);
+}
+
+.nav-link {
+    position: relative;
+    transition: color 0.2s ease;
+}
+
+.nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: var(--alva-amber);
+    border-radius: 9999px;
+}
+
+.alva-card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.alva-card:hover {
+    transform: translateY(-4px);
+}
+
+.cv-auto {
+    content-visibility: auto;
+    contain-intrinsic-size: 0 360px;
+}
+
+/* WCAG 2.2 AA: High-contrast placeholders (7.02:1 on white, 6.45:1 on cream) */
+input::placeholder,
+textarea::placeholder {
+    color: #57534E;
+    opacity: 1;
+}
+
+/* WCAG 2.2 AA: Dual-ring focus indicator visible on both light & dark surfaces */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+    outline: 2px solid var(--alva-espresso);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 4px var(--alva-amber-light);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+        transform: none !important;
+    }
+}
