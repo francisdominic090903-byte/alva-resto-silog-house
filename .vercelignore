@@ -1,0 +1,12 @@
+# Exclude read-only legacy assets (~39 MB), CLI scripts, docs, and local secrets from Vercel uploads
+legacy_frontend/
+scripts/
+tasks/
+database/
+.env
+.env.*
+*.log
+*.md
+.git/
+.vscode/
+.idea/
