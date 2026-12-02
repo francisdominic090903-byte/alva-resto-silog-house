@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Alva Resto Silog House</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="icon" type="image/webp" href="../images/Alva Logo.webp">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        .tail-container * {
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+
+        .nav-link {
+            position: relative;
+            transition: color 0.3s;
+        }
+
+        .nav-link.active::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background-color: #f59e0b;
+            /* amber-500 */
+            border-radius: 9999px;
+        }
+
+        .menu-card {
+            transition: all 0.4s ease;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+        }
+
+        .tab-active {
+            background-color: #f59e0b;
+            color: white;
+            border-color: #f59e0b;
+        }
+    </style>
+</head>
+
+<body class="tail-container bg-[#FAF5EB] text-gray-800">
+
+    <nav class="bg-black fixed w-full z-50 top-0 border-b border-amber-500">
+        <div class="max-w-screen-xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between">
+
+            <a href="home.html" class="flex items-center gap-3">
+                <img src="../images/Alva Logo.webp"
+                    class="h-14 w-14 rounded-full border-4 border-amber-400 shadow-md object-cover" alt="Alva Resto">
+                <div>
+                    <h1 class="text-white text-xl font-bold">Alva Resto</h1>
+                    <p class="text-amber-400 text-xs">Silog House</p>
+                </div>
+            </a>
+
+            <button data-collapse-toggle="navbar-menu" type="button"
+                class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-amber-500 rounded-lg md:hidden hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-amber-500"
+                aria-controls="navbar-menu" aria-expanded="false">
+                <span class="sr-only">Open main menu</span>
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+
+            <div class="hidden w-full md:block md:w-auto" id="navbar-menu">
+                <div
+                    class="flex flex-col mt-4 md:flex-row md:items-center md:gap-8 md:mt-0 text-white font-medium bg-gray-900 md:bg-transparent p-4 md:p-0 rounded-2xl border border-gray-800 md:border-0">
+                    <a href="home.html" class="block py-2 px-3 md:p-0 nav-link hover:text-amber-400">Home</a>
+                    <a href="about.html" class="block py-2 px-3 md:p-0 nav-link hover:text-amber-400">About</a>
+                    <a href="services.html" class="block py-2 px-3 md:p-0 nav-link active text-amber-400">Menu</a>
+                    <a href="gallery.html" class="block py-2 px-3 md:p-0 nav-link hover:text-amber-400">Gallery</a>
+                    <a href="contact.html" class="block py-2 px-3 md:p-0 nav-link hover:text-amber-400">Contact</a>
+                </div>
+            </div>
+
+        </div>
+    </nav>
+
+    <section class="pt-28 pb-12 bg-[#2C1A12] text-white">
+        <div class="max-w-screen-xl mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold tracking-tight">Our Menu</h1>
+            <p class="mt-4 text-amber-300 text-lg">Tasty • Fresh • Made with Love in San Jose, Antique</p>
+        </div>
+    </section>
+
+    <div class="max-w-screen-xl mx-auto px-6 py-10">
+        <div class="flex flex-wrap gap-3 justify-center mb-12" id="category-tabs">
+            <button onclick="showCategory(0)"
+                class="tab-button px-6 py-3 rounded-full font-medium text-sm border border-amber-500 hover:bg-amber-100">Silog
+                Meals</button>
+            <button onclick="showCategory(1)"
+                class="tab-button px-6 py-3 rounded-full font-medium text-sm border border-amber-500 hover:bg-amber-100">Unli
+                Meals</button>
+            <button onclick="showCategory(2)"
+                class="tab-button px-6 py-3 rounded-full font-medium text-sm border border-amber-500 hover:bg-amber-100">Soup
+                Meals</button>
+            <button onclick="showCategory(3)"
+                class="tab-button px-6 py-3 rounded-full font-medium text-sm border border-amber-500 hover:bg-amber-100">Kare-Kare</button>
+            <button onclick="showCategory(4)"
+                class="tab-button px-6 py-3 rounded-full font-medium text-sm border border-amber-500 hover:bg-amber-100">Snacks</button>
+            <button onclick="showCategory(5)"
+                class="tab-button px-6 py-3 rounded-full font-medium text-sm border border-amber-500 hover:bg-amber-100">99ers
+                Combo</button>
+        </div>
+
+        <div id="categories">
+            <div class="category-panel grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" data-index="0">
+                <div class="menu-card bg-white rounded-3xl overflow-hidden shadow-xl">
+                    <img src="../menu images/Hotsilog.webp" loading="lazy" class="w-full h-64 object-cover"
+                        alt="Hotsilog">
+                    <div class="p-6 text-center">
+                        <h5 class="text-2xl font-semibold text-slate-800">Hotsilog</h5>
+                        <p class="text-gray-600 mt-2">₱60</p>
+                    </div>
+                </div>
+
+                <div class="menu-card bg-white rounded-3xl overflow-hidden shadow-xl">
+                    <img src="../menu images/Cansilog.webp" loading="lazy" class="w-full h-64 object-cover"
+                        alt="Cansilog">
+                    <div class="p-6 text-center">
+                        <h5 class="text-2xl font-semibold text-slate-800">Cansilog</h5>
+                        <p class="text-gray-600 mt-2">₱55</p>
+                    </div>
+                </div>
+
+                <div class="menu-card bg-white rounded-3xl overflow-hidden shadow-xl">
+                    <img src="../menu images/Cornsilog.webp" loading="lazy" class="w-full h-64 object-cover"
+                        alt="Cornsilog">
+                    <div class="p-6 text-center">
+                        <h5 class="text-2xl font-semibold text-slate-800">Cornsilog</h5>
+                        <p class="text-gray-600 mt-2">₱55</p>
+                    </div>
+                </div>
+
+                <div class="menu-card bg-white rounded-3xl overflow-hidden shadow-xl">
+                    <img src="../menu images/Loafsilog.webp" loading="lazy" class="w-full h-64 object-cover"
+                        alt="Loafsilog">
+                    <div class="p-6 text-center">
+                        <h5 class="text-2xl font-semibold text-slate-800">Loafsilog</h5>
+                        <p class="text-gray-600 mt-2">₱55</p>
+                    </div>
+                </div>
+
+                <div class="menu-card bg-white rounded-3xl overflow-hidden shadow-xl">
+                    <img src="../menu images/Sisilog.webp" loading="lazy" class="w-full h-64 object-cover"
+                        alt="Sisilog">
+                    <div class="p-6 text-center">
+                        <h5 class="text-2xl font-semibold text-slate-800">Sisilog</h5>
+                        <p class="text-gray-600 mt-2">₱65</p>
+                    </div>
+                </div>
+
+                <div class="menu-card bg-white rounded-3xl overflow-hidden shadow-xl">
+                    <img src="../menu images/Tapsilog.webp" loading="lazy" class="w-full h-64 object-cover"
+                        alt="Tapsilog">
+                    <div class="p-6 text-center">
+                        <h5 class="text-2xl font-semibold text-slate-800">Tapsilog</h5>
+                        <p class="text-gray-600 mt-2">Pork(₱65) <br>Beef(₱85)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="category-panel hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" data-index="1">
+                <div class="menu-card bg-white rounded-3xl overflow-hidden shadow-xl">
+                    <img src="../menu images/Supersisig.webp" loading="lazy" class="w-full h-64 object-cover"
+                        alt="Super Sisig">
+                    <div class="p-6 text-center">
+                        <h5 class="text-2xl font-semibold text-slate-800">Super Sisig</h5>
+                        <p class="text-gray-600 mt-2">Unli Sisig<br>Unli Rice<br>Unli Juice<br>Strictly NO LEFTOVERS &
+                            SHARING<br>₱249</p>
+                    </div>
+                </div>
+
+                <div class="menu-card bg-white rounded-3xl overflow-hidden shadow-xl">
+                    <img src="../menu images/Inasal.webp" loading="lazy" class="w-full h-64 object-cover" alt="Inasal">
+                    <div class="p-6 text-center">
+                        <h5 class="text-2xl font-semibold text-slate-800">Inasal</h5>
+                        <p class="text-gray-600 mt-2">PAA Solo ₱90<br>Pecho Solo ₱100<br>PAA w/Unli Rice ₱119<br>Pecho
+                            w/Unli Rice ₱129</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="category-panel hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" data-index="2">
+                <div class="menu-card bg-white rounded-3xl overflow-hidden shadow-xl">
+                    <img src="../menu images/Arroz.webp" loading="lazy" class="w-full h-64 object-cover"
+                        alt="Arroz Caldo">
+                    <div class="p-6 text-center">
+                        <h5 class="text-2xl font-semibold text-slate-800">Arroz Caldo</h5>
+                        <p class="text-gray-600 mt-2">₱40</p>
+                    </div>
+                </div>
+
+                <div class="menu-card bg-white rounded-3xl overflow-hidden shadow-xl">
+                    <img src="../menu images/Pares.webp" loading="lazy" class="w-full h-64 object-cover" alt="Pares">
+                    <div class="p-6 text-center">
+                        <h5 class="text-2xl font-semibold text-slate-800">Pares</h5>
+                        <p class="text-gray-600 mt-2">Ordinary ₱49<br>Mami ₱59<br>Overload ₱109</p>
+                    </div>
+                </div>
+
+                <div class="menu-card bg-white rounded-3xl overflow-hidden shadow-xl">
+                    <img src="../menu images/Lomi.webp" loading="lazy" class="w-full h-64 object-cover" alt="Lomi">
+                    <div class="p-6 text-center">
+                        <h5 class="text-2xl font-semibold text-slate-800">Lomi</h5>
+                        <p class="text-gray-600 mt-2">Ordinary ₱60<br>Barkada ₱159</p>
+                    </div>
+                </div>
+
+                <div class="menu-card bg-white rounded-3xl overflow-hidden shadow-xl">
+                    <img src="../menu images/batchoy.webp" loading="lazy" class="w-full h-64 object-cover"
+                        alt="Batchoy">
+                    <div class="p-6 text-center">
+                        <h5 class="text-2xl font-semibold text-slate-800">Batchoy</h5>
+                        <p class="text-gray-600 mt-2">Special ₱59<br>Extra ₱79<br>Super ₱89</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="category-panel hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" data-index="3">
+                <div class="menu-card bg-white rounded-3xl overflow-hidden shadow-xl">
+                    <img src="../menu images/kare.webp" loading="lazy" class="w-full h-64 object-cover" alt="Kare-Kare">
+                    <div class="p-6 text-center">
+                        <h5 class="text-2xl font-semibold text-slate-800">Kare-Kare Special</h5>
+                        <p class="text-gray-600 mt-2">Beef Kare-Kare Unli Rice ₱169<br>Bagnet Kare-Kare Unli Rice
+                            ₱159<br>Bagnet Kare-Kare Good for 2 W/Out Rice ₱150<br>Beef Kare-Kare Single Serving
+                            ₱99<br>Bagnet Kare-Kare Single Serving ₱99</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="category-panel hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" data-index="4">
+                <div class="menu-card bg-white rounded-3xl overflow-hidden shadow-xl">
+                    <img src="../menu images/Burrito.webp" loading="lazy" class="w-full h-64 object-cover"
+                        alt="Burrito">
+                    <div class="p-6 text-center">
+                        <h5 class="text-2xl font-semibold text-slate-800">Burrito</h5>
+                        <p class="text-gray-600 mt-2">Solo ₱99</p>
+                    </div>
+                </div>
+
+                <div class="menu-card bg-white rounded-3xl overflow-hidden shadow-xl">
+                    <img src="../menu images/burger.webp" loading="lazy" class="w-full h-64 object-cover" alt="Burrito">
+                    <div class="p-6 text-center">
+                        <h5 class="text-2xl font-semibold text-slate-800">Burger</h5>
+                        <p class="text-gray-600 mt-2">Cheese Burger ₱40<br>Egg Burger ₱50<br>Cheicken Burger ₱69</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="category-panel hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" data-index="5">
+                <div class="menu-card bg-white rounded-3xl overflow-hidden shadow-xl">
+                    <img src="../menu images/seta.webp" loading="lazy" class="w-full h-64 object-cover" alt="Set A">
+                    <div class="p-6 text-center">
+                        <h5 class="text-2xl font-semibold text-slate-800">Set A</h5>
+                        <p class="text-gray-600 mt-2">2 Java Rice<br>2 Chicken<br>3 Lumpia<br>3 Siomai ₱99</p>
+                    </div>
+                </div>
+
+                <div class="menu-card bg-white rounded-3xl overflow-hidden shadow-xl">
+                    <img src="../menu images/setb.webp" loading="lazy" class="w-full h-64 object-cover" alt="Set B">
+                    <div class="p-6 text-center">
+                        <h5 class="text-2xl font-semibold text-slate-800">Set B</h5>
+                        <p class="text-gray-600 mt-2">2 Java Rice<br>1 Sisig<br>3 Lumpia<br>3 Siomai ₱99</p>
+                    </div>
+                </div>
+
+                <div class="menu-card bg-white rounded-3xl overflow-hidden shadow-xl">
+                    <img src="../menu images/setc.webp" loading="lazy" class="w-full h-64 object-cover" alt="Set C">
+                    <div class="p-6 text-center">
+                        <h5 class="text-2xl font-semibold text-slate-800">Set C</h5>
+                        <p class="text-gray-600 mt-2">Spaghetti/Carbonara<br>2 Chicken<br>4 Lumpia ₱99</p>
+                    </div>
+                </div>
+
+                <div class="menu-card bg-white rounded-3xl overflow-hidden shadow-xl">
+                    <img src="../menu images/setd.webp" loading="lazy" class="w-full h-64 object-cover" alt="Set D">
+                    <div class="p-6 text-center">
+                        <h5 class="text-2xl font-semibold text-slate-800">Set D</h5>
+                        <p class="text-gray-600 mt-2">2 Java Rice<br>1 Tapa(Pork)<br>3 Lumpia<br>3 Siomai ₱99</p>
+                    </div>
+                </div>
+
+                <div class="menu-card bg-white rounded-3xl overflow-hidden shadow-xl">
+                    <img src="../menu images/sete.webp" loading="lazy" class="w-full h-64 object-cover" alt="Set E">
+                    <div class="p-6 text-center">
+                        <h5 class="text-2xl font-semibold text-slate-800">Set E</h5>
+                        <p class="text-gray-600 mt-2">2 Pastil Plain Rice<br>3 Lumpia<br>3 Siomai<br>2 Chicken ₱99</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-black text-white py-12">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+
+            <div class="flex items-center justify-center gap-4 mb-6">
+                <img src="../images/Alva Logo.webp" class="h-16 w-16 rounded-full border-4 border-amber-400"
+                    alt="Alva Resto">
+                <p class="text-amber-400 font-bold text-xl md:text-2xl mb-0">ALVA RESTO SILOG HOUSE</p>
+            </div>
+
+            <!-- Address and Copyright -->
+            <p class="text-gray-400">Rodriguez Street, Brgy. 8, San Jose, Antique • Open Daily 8:00 AM - 10:00 PM</p>
+            <p class="mt-8 text-sm text-gray-500">© 2026 Alva Resto Silog House. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Tab System
+        function showCategory(index) {
+            // Hide all panels
+            document.querySelectorAll('.category-panel').forEach(panel => {
+                panel.classList.add('hidden');
+            });
+
+            // Show selected panel
+            const selectedPanel = document.querySelector(`.category-panel[data-index="${index}"]`);
+            if (selectedPanel) selectedPanel.classList.remove('hidden');
+
+            // Update active tab style
+            document.querySelectorAll('.tab-button').forEach((btn, i) => {
+                if (i === index) {
+                    btn.classList.add('tab-active');
+                } else {
+                    btn.classList.remove('tab-active');
+                }
+            });
+        }
+
+        // Set first tab as active on load
+        window.onload = () => {
+            showCategory(0);
+        };
+    </script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</body>
+
+</html>

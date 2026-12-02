@@ -42,7 +42,7 @@ if ($isEditing && !empty($editPromo['ends_at'])) {
                 <div class="md:col-span-1">
                     <label for="promo-title" class="block text-sm font-semibold text-[#2C1A12] mb-1.5">Title</label>
                     <input id="promo-title" type="text" name="title" required value="<?= e((string) ($editPromo['title'] ?? '')) ?>"
-                           placeholder="e.g., Midnight Silog Bundle"
+                           placeholder="e.g., Dinner Silog Bundle"
                            class="w-full px-4 py-3 rounded-2xl border border-gray-500 focus:border-[#2C1A12] focus:ring-2 focus:ring-[#2C1A12]">
                 </div>
 

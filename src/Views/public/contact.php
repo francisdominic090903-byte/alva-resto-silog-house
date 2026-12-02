@@ -8,12 +8,12 @@ declare(strict_types=1);
 <section class="py-12 sm:py-16 bg-[#FAF5EB]">
     <div class="max-w-screen-xl mx-auto px-4 sm:px-6">
         <div class="text-center mb-12">
-            <p class="text-amber-700 text-xs font-bold uppercase tracking-widest mb-2">Open 24/7</p>
+            <p class="text-amber-700 text-xs font-bold uppercase tracking-widest mb-2">Open Daily • 8:00 AM – 10:00 PM</p>
             <h1 class="font-display text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-[#2C1A12] mb-4">
                 Contact Us
             </h1>
             <p class="text-lg text-[#2C1A12]/80 max-w-lg mx-auto">
-                Have questions, group orders, or feedback? Reach out anytime — we are always open.
+                Have questions, group orders, or feedback? Reach out during our daily hours (8:00 AM – 10:00 PM) or send us a message below.
             </p>
         </div>
 
@@ -85,7 +85,7 @@ declare(strict_types=1);
                             <div>
                                 <h3 class="font-semibold text-[#2C1A12] text-lg">Hours</h3>
                                 <p class="text-gray-700 mt-1 text-sm">
-                                    Always Open <span class="font-bold text-[#2C1A12]">24/7</span>
+                                    Open Daily <span class="font-bold text-[#2C1A12]">8:00 AM – 10:00 PM</span>
                                 </p>
                             </div>
                         </div>

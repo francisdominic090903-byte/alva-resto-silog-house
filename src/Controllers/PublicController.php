@@ -27,7 +27,7 @@ final class PublicController
         2 => 'Barkada dining table enjoying Filipino comfort meals',
         3 => 'Warm evening ambiance inside Alva Resto on Rodriguez Street',
         4 => 'Diners enjoying freshly cooked Silog favorites together',
-        5 => 'Late-night guests dining at Alva Resto 24/7 Silog House',
+        5 => 'Evening guests dining at Alva Resto Silog House',
         6 => 'Family meal gathering at Alva Resto in San Jose, Antique',
         7 => 'Happy customers celebrating over hearty plates at Alva Resto',
         8 => 'Cozy dining corner filled with diners enjoying hot meals',
@@ -131,7 +131,7 @@ final class PublicController
 
         View::render('public/home', [
             'title' => 'Home',
-            'description' => 'Alva Resto Silog House — Freshly cooked Filipino Silog meals, Unli Sisig, Pares, Batchoy, Kare-Kare, and 99ers Combos open 24/7 in San Jose, Antique.',
+            'description' => 'Alva Resto Silog House — Freshly cooked Filipino Silog meals, Unli Sisig, Pares, Batchoy, Kare-Kare, and 99ers Combos open daily 8:00 AM – 10:00 PM in San Jose, Antique.',
             'preloadImage' => '/assets/images/alva-bg.webp',
             'promotions' => $promotions,
             'mostOrdered' => $mostOrdered,
@@ -145,7 +145,7 @@ final class PublicController
     {
         View::render('public/about', [
             'title' => 'Our Story',
-            'description' => 'Learn about Alva Resto Silog House — serving freshly cooked Lutong Bahay Filipino comfort food 24/7 at Rodriguez Street, Brgy. 8, San Jose, Antique.',
+            'description' => 'Learn about Alva Resto Silog House — serving freshly cooked Lutong Bahay Filipino comfort food daily from 8:00 AM – 10:00 PM at Rodriguez Street, Brgy. 8, San Jose, Antique.',
             'preloadImage' => '/assets/images/old-logo.webp',
         ], 'layouts/main');
     }
@@ -288,7 +288,7 @@ final class PublicController
         $user = Auth::user();
         View::render('public/contact', [
             'title' => 'Contact Us',
-            'description' => 'Visit Alva Resto Silog House 24/7 at Rodriguez Street, Brgy. 8, San Jose, Antique, call 0997 612 3892, or send us an inquiry.',
+            'description' => 'Visit Alva Resto Silog House daily (8:00 AM – 10:00 PM) at Rodriguez Street, Brgy. 8, San Jose, Antique, call 0997 612 3892, or send us an inquiry.',
             'prefillName' => $user['fullname'] ?? '',
             'prefillEmail' => $user['email'] ?? '',
         ], 'layouts/main');

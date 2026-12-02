@@ -20,7 +20,7 @@ $defaultNotes = old('notes', '');
 <section class="py-12 bg-[#2C1A12] text-white border-b border-amber-500/30">
     <div class="max-w-screen-xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-            <p class="text-amber-400 text-xs font-bold uppercase tracking-widest mb-1">24/7 Ordering</p>
+            <p class="text-amber-400 text-xs font-bold uppercase tracking-widest mb-1">Open Daily • 8:00 AM – 10:00 PM</p>
             <h1 class="font-display text-3xl sm:text-4xl font-bold">Your Cart &amp; Checkout</h1>
         </div>
         <a href="/menu" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-black text-sm font-bold transition-colors self-start sm:self-auto">

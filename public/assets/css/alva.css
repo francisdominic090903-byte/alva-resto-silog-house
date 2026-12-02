@@ -76,6 +76,149 @@ textarea:focus-visible,
     box-shadow: 0 0 0 4px var(--alva-amber-light);
 }
 
+
+/* Keep layout stable when the modal locks page scroll (no scrollbar jump) */
+html {
+    scrollbar-gutter: stable;
+}
+
+html.alva-modal-open,
+html.alva-drawer-open {
+    overflow: hidden;
+}
+
+/* Mobile slide-over drawer — GPU-composited (transform + opacity only) */
+@keyframes alva-drawer-in {
+    from {
+        opacity: 0.6;
+        transform: translate3d(100%, 0, 0);
+    }
+    to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+@keyframes alva-drawer-out {
+    from {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+    to {
+        opacity: 0.6;
+        transform: translate3d(100%, 0, 0);
+    }
+}
+
+.alva-drawer-root[hidden] {
+    display: none;
+}
+
+.alva-drawer-backdrop {
+    animation: alva-modal-backdrop-in 220ms ease-out both;
+}
+
+.alva-drawer-panel {
+    animation: alva-drawer-in 260ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.alva-drawer-root.is-closing .alva-drawer-backdrop {
+    animation: alva-modal-backdrop-out 200ms ease-in forwards;
+}
+
+.alva-drawer-root.is-closing .alva-drawer-panel {
+    animation: alva-drawer-out 200ms cubic-bezier(0.4, 0, 1, 1) forwards;
+}
+
+.alva-drawer-panel a:focus-visible,
+.alva-drawer-panel button:focus-visible,
+.alva-drawer-panel:focus-visible {
+    outline: 2px solid var(--alva-amber-light);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.28);
+}
+
+/* Centered Notification Modal — GPU-composited (transform + opacity only) */
+@keyframes alva-modal-backdrop-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes alva-modal-backdrop-out {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}
+
+@keyframes alva-modal-in {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes alva-modal-out {
+    from {
+        opacity: 1;
+        transform: scale(1);
+    }
+    to {
+        opacity: 0;
+        transform: scale(0.96);
+    }
+}
+
+@keyframes alva-badge-pop {
+    0% { transform: scale(1); }
+    40% { transform: scale(1.26); }
+    100% { transform: scale(1); }
+}
+
+.alva-modal-root[hidden] {
+    display: none;
+}
+
+.alva-modal-backdrop {
+    animation: alva-modal-backdrop-in 200ms ease-out both;
+}
+
+.alva-modal-panel {
+    animation: alva-modal-in 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Brand-matched warm amber focus rings inside the dark charcoal modal */
+.alva-modal-panel a:focus-visible,
+.alva-modal-panel button:focus-visible {
+    outline: 2px solid var(--alva-amber-light);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.28);
+}
+
+.alva-modal-root.is-closing .alva-modal-backdrop {
+    animation: alva-modal-backdrop-out 160ms ease-in forwards;
+}
+
+.alva-modal-root.is-closing .alva-modal-panel {
+    animation: alva-modal-out 160ms cubic-bezier(0.4, 0, 1, 1) forwards;
+}
+
+.alva-badge-pop {
+    animation: alva-badge-pop 240ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Micro-interaction press feedback for action buttons */
+.alva-btn-press {
+    transition: background-color 150ms ease, color 150ms ease, transform 120ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.alva-btn-press:active:not(:disabled) {
+    transform: scale(0.97);
+}
+
+/* Tiered Reduced Motion (WCAG 2.3.3 / C39): drop scale movement, keep short opacity fades */
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
@@ -85,5 +228,29 @@ textarea:focus-visible,
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
         transform: none !important;
+    }
+
+    @keyframes alva-modal-fade-in {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+
+    @keyframes alva-modal-fade-out {
+        from { opacity: 1; }
+        to { opacity: 0; }
+    }
+
+    .alva-modal-backdrop,
+    .alva-modal-panel,
+    .alva-drawer-backdrop,
+    .alva-drawer-panel {
+        animation: alva-modal-fade-in 150ms ease both !important;
+    }
+
+    .alva-modal-root.is-closing .alva-modal-backdrop,
+    .alva-modal-root.is-closing .alva-modal-panel,
+    .alva-drawer-root.is-closing .alva-drawer-backdrop,
+    .alva-drawer-root.is-closing .alva-drawer-panel {
+        animation: alva-modal-fade-out 120ms ease forwards !important;
     }
 }

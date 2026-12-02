@@ -4,10 +4,10 @@ declare(strict_types=1);
 
 $pageTitle = isset($title) && is_string($title) && $title !== ''
     ? $title . ' | Alva Resto Silog House'
-    : 'Alva Resto Silog House | 24/7 Dining & Ordering';
+    : 'Alva Resto Silog House | 8:00 AM – 10:00 PM Dining & Ordering';
 $metaDescription = isset($description) && is_string($description) && $description !== ''
     ? $description
-    : 'Order freshly cooked Filipino Silog meals, Unli Sisig, Pares, Batchoy, Kare-Kare, and 99ers Combos 24/7 from Alva Resto Silog House in San Jose, Antique.';
+    : 'Order freshly cooked Filipino Silog meals, Unli Sisig, Pares, Batchoy, Kare-Kare, and 99ers Combos daily from 8:00 AM – 10:00 PM at Alva Resto Silog House in San Jose, Antique.';
 ?>
 <!DOCTYPE html>
 <html lang="en">

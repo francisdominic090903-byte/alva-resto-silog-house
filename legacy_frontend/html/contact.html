@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alva Resto Silog House</title>
+    <link rel="icon" type="image/webp" href="../images/Alva Logo.webp">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <style>
+        .tail-container * {
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+
+        .nav-link {
+            position: relative;
+            transition: color 0.3s;
+        }
+
+        .nav-link.active::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background-color: #f59e0b;
+            /* amber-500 */
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+
+<body class="tail-container bg-[#FAF5EB]">
+
+    <!-- Navbar -->
+    <nav class="bg-black fixed w-full z-50 top-0 border-b border-amber-500">
+        <div class="max-w-screen-xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between">
+
+            <a href="home.html" class="flex items-center gap-3">
+                <img src="../images/Alva Logo.webp"
+                    class="h-14 w-14 rounded-full border-4 border-amber-400 shadow-md object-cover" alt="Alva Resto">
+                <div>
+                    <h1 class="text-white text-xl font-bold">Alva Resto</h1>
+                    <p class="text-amber-400 text-xs">Silog House</p>
+                </div>
+            </a>
+
+            <button data-collapse-toggle="navbar-menu" type="button"
+                class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-amber-500 rounded-lg md:hidden hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-amber-500"
+                aria-controls="navbar-menu" aria-expanded="false">
+                <span class="sr-only">Open main menu</span>
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+
+            <div class="hidden w-full md:block md:w-auto" id="navbar-menu">
+                <div
+                    class="flex flex-col mt-4 md:flex-row md:items-center md:gap-8 md:mt-0 text-white font-medium bg-gray-900 md:bg-transparent p-4 md:p-0 rounded-2xl border border-gray-800 md:border-0">
+                    <a href="home.html" class="block py-2 px-3 md:p-0 nav-link hover:text-amber-400">Home</a>
+                    <a href="about.html" class="block py-2 px-3 md:p-0 nav-link hover:text-amber-400">About</a>
+                    <a href="services.html" class="block py-2 px-3 md:p-0 nav-link hover:text-amber-400">Menu</a>
+                    <a href="gallery.html" class="block py-2 px-3 md:p-0 nav-link hover:text-amber-400">Gallery</a>
+                    <a href="contact.html" class="block py-2 px-3 md:p-0 nav-link active text-amber-400">Contact</a>
+                </div>
+            </div>
+
+        </div>
+    </nav>
+
+    <section class="pt-28 pb-16 bg-[#FAF5EB] min-h-screen">
+
+        <div class="max-w-screen-xl mx-auto px-6 w-full">
+
+            <div class="pt-2 pb-16">
+                <div class="max-w-screen-2xl mx-auto px-6">
+                    <div class="text-center mb-12">
+                        <h1
+                            class="mb-6 text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-[#2C1A12] leading-tight">
+                            Contact Us
+                        </h1>
+                        <p class="text-xl text-[#2C1A12] max-w-lg mx-auto">
+                            Have questions about our services? We'd love to hear from you.
+                        </p>
+                    </div>
+
+                    <div class="grid lg:grid-cols-12 gap-10 max-w-7xl mx-auto">
+
+                        <!-- Contact Information -->
+                        <div class="lg:col-span-5">
+                            <div class="bg-white rounded-3xl p-8 border border-gray-100 shadow-sm">
+                                <h2 class="text-2xl font-semibold text-[#2C1A12] mb-8">Contact Information</h2>
+
+                                <div class="space-y-8">
+
+                                    <div class="flex gap-5">
+                                        <div
+                                            class="w-12 h-12 bg-amber-100 text-amber-600 rounded-2xl flex items-center justify-center text-3xl flex-shrink-0">
+                                            <i class="fa-solid fa-location-crosshairs"
+                                                style="color: rgb(44, 26, 18);"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-semibold text-[#2C1A12] text-lg">Our Location</h4>
+                                            <p class="text-[#2C1A12] mt-1 leading-relaxed">
+                                                Rodriguez Street, Brgy. 8<br>
+                                                San Jose de Buenavista, Antique 5700<br>
+                                                Philippines
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex gap-5">
+                                        <div
+                                            class="w-12 h-12 bg-amber-100 text-amber-600 rounded-2xl flex items-center justify-center text-3xl flex-shrink-0">
+                                            <i class="fa-solid fa-phone" style="color: rgb(44, 26, 18);"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-semibold text-[#2C1A12] text-lg">Phone</h4>
+                                            <p class="text-[#2C1A12] mt-1">
+                                                <a href="tel:09976123892"
+                                                    class="hover:text-amber-600 transition-colors">
+                                                    0997 612 3892
+                                                </a>
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex gap-5">
+                                        <div
+                                            class="w-12 h-12 bg-amber-100 text-amber-600 rounded-2xl flex items-center justify-center text-3xl flex-shrink-0">
+                                            <i class="fa-brands fa-facebook-messenger"
+                                                style="color: rgb(44, 26, 18);"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-semibold text-[#2C1A12] text-lg">Messenger</h4>
+                                            <p class="text-[#2C1A12] mt-1">
+                                                <a href="https://www.facebook.com/messages/t/134880159712635/"
+                                                    target="_blank" class="hover:text-amber-600 transition-colors">
+                                                    ALVA RESTO Silog house
+                                                </a>
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex gap-5">
+                                        <div
+                                            class="w-12 h-12 bg-amber-100 text-amber-600 rounded-2xl flex items-center justify-center text-3xl flex-shrink-0">
+                                            <i class="fa-solid fa-clock" style="color: rgb(44, 26, 18);"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-semibold text-[#2C1A12] text-lg">Hours</h4>
+                                            <p class="text-[#2C1A12] mt-1">
+                                                Always Open<br>
+                                                <span class="font-semibold">24/7</span>
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                                <div class="mt-12 pt-8 border-t border-gray-100">
+                                    <h4 class="font-semibold text-[#2C1A12] text-lg mb-4">Follow Us</h4>
+                                    <div class="flex gap-4">
+                                        <a href="https://web.facebook.com/profile.php?id=61551916154605" target="_blank"
+                                            class="w-12 h-12 bg-[#2C1A12] hover:bg-amber-500 text-white rounded-2xl flex items-center justify-center text-2xl transition-all">
+                                            <i class="fa-brands fa-facebook-f"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Message Form -->
+                        <div class="lg:col-span-7">
+                            <div class="bg-white rounded-3xl p-10 border border-gray-100 shadow-sm">
+                                <h3 class="text-3xl font-semibold text-[#2C1A12] mb-8">Send us a Message</h3>
+
+                                <form id="feedbackForm" action="#" method="POST" class="space-y-8">
+                                    <div class="grid md:grid-cols-2 gap-6">
+                                        <div>
+                                            <label class="block text-sm font-medium text-gray-700 mb-2">Full
+                                                Name</label>
+                                            <input type="text" required
+                                                class="w-full px-6 py-4 border border-gray-300 rounded-2xl focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500 transition-all"
+                                                placeholder="Juan Dela Cruz">
+                                        </div>
+                                        <div>
+                                            <label class="block text-sm font-medium text-gray-700 mb-2">Email
+                                                Address</label>
+                                            <input type="email" required
+                                                class="w-full px-6 py-4 border border-gray-300 rounded-2xl focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500 transition-all"
+                                                placeholder="@email.com">
+                                        </div>
+                                    </div>
+
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">Subject</label>
+                                        <input type="text" required
+                                            class="w-full px-6 py-4 border border-gray-300 rounded-2xl focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500 transition-all"
+                                            placeholder="Inquiry about...">
+                                    </div>
+
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                                        <textarea rows="7" required
+                                            class="w-full px-6 py-4 border border-gray-300 rounded-3xl focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500 transition-all resize-y"
+                                            placeholder="Write your message here..."></textarea>
+                                    </div>
+
+                                    <button type="submit"
+                                        class="w-full bg-[#2C1A12] hover:bg-amber-500 text-white font-semibold py-5 rounded-2xl transition-all text-lg">
+                                        Send Message
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- GOOGLE MAP - Now inside a matching white box -->
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="bg-white rounded-3xl p-8 border border-gray-100 shadow-sm">
+                    <h3 class="text-2xl font-semibold text-[#2C1A12] mb-6 flex items-center gap-3">
+                        Find Us on the Map
+                    </h3>
+                    <div class="rounded-2xl overflow-hidden border border-gray-200">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d312.33555641113355!2d121.9499203580293!3d10.740553721139293!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33ae398ca4933b37%3A0xeb2f370fd9f18459!2sAlvaresto!5e1!3m2!1sen!2sph!4v1776733244427!5m2!1sen!2sph"
+                            width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black text-white py-12">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+
+            <div class="flex items-center justify-center gap-4 mb-6">
+                <img src="../images/Alva Logo.webp" class="h-16 w-16 rounded-full border-4 border-amber-400"
+                    alt="Alva Resto">
+                <p class="text-amber-400 font-bold text-xl md:text-2xl mb-0">ALVA RESTO SILOG HOUSE</p>
+            </div>
+
+            <!-- Address and Copyright -->
+            <p class="text-gray-400">Rodriguez Street, Brgy. 8, San Jose, Antique • Open Daily 8:00 AM - 10:00 PM</p>
+            <p class="mt-8 text-sm text-gray-500">© 2026 Alva Resto Silog House. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- SweetAlert -->
+    <script>
+        document.getElementById('feedbackForm').addEventListener('submit', function (event) {
+            event.preventDefault();
+
+            Swal.fire({
+                title: 'Message Sent!',
+                text: 'Thank you for your feedback. We will get back to you soon!',
+                icon: 'success',
+                iconColor: '#f59e0b',
+                confirmButtonText: 'Perfect',
+                confirmButtonColor: '#2C1A12',
+                background: '#ffffff',
+                customClass: {
+                    popup: 'rounded-3xl',
+                    confirmButton: 'rounded-xl px-10 py-3'
+                }
+            }).then((result) => {
+                if (result.isConfirmed) {
+                    event.target.reset();
+                }
+            });
+        });
+    </script>
+
+    <!-- Flowbite cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</body>
+
+</html>

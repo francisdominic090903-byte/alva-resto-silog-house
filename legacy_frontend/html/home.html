@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alva Resto Silog House</title>
+    <link rel="icon" type="image/webp" href="../images/Alva Logo.webp">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .tail-container * {
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+
+        .logo-font {
+            font-family: 'Playfair Display', serif;
+        }
+
+
+        .nav-link {
+            position: relative;
+            transition: color 0.3s;
+        }
+
+        .nav-link.active::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background-color: #f59e0b;
+            /* amber-500 */
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+
+<body class="tail-container">
+
+    <!-- Navbar -->
+    <nav class="bg-black fixed w-full z-50 top-0 border-b border-amber-500">
+        <div class="max-w-screen-xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between">
+
+            <a href="home.html" class="flex items-center gap-3">
+                <img src="../images/Alva Logo.webp"
+                    class="h-14 w-14 rounded-full border-4 border-amber-400 shadow-md object-cover" alt="Alva Resto">
+                <div>
+                    <h1 class="text-white text-xl font-bold">Alva Resto</h1>
+                    <p class="text-amber-400 text-xs">Silog House</p>
+                </div>
+            </a>
+
+            <button data-collapse-toggle="navbar-menu" type="button"
+                class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-amber-500 rounded-lg md:hidden hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-amber-500"
+                aria-controls="navbar-menu" aria-expanded="false">
+                <span class="sr-only">Open main menu</span>
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+
+            <div class="hidden w-full md:block md:w-auto" id="navbar-menu">
+                <div
+                    class="flex flex-col mt-4 md:flex-row md:items-center md:gap-8 md:mt-0 text-white font-medium bg-gray-900 md:bg-transparent p-4 md:p-0 rounded-2xl border border-gray-800 md:border-0">
+                    <a href="home.html" class="block py-2 px-3 md:p-0 nav-link active text-amber-400">Home</a>
+                    <a href="about.html" class="block py-2 px-3 md:p-0 nav-link hover:text-amber-400">About</a>
+                    <a href="services.html" class="block py-2 px-3 md:p-0 nav-link hover:text-amber-400">Menu</a>
+                    <a href="gallery.html" class="block py-2 px-3 md:p-0 nav-link hover:text-amber-400">Gallery</a>
+                    <a href="contact.html" class="block py-2 px-3 md:p-0 nav-link hover:text-amber-400">Contact</a>
+                </div>
+            </div>
+
+        </div>
+    </nav>
+
+    <section class="pt-28 pb-16 min-h-screen flex items-center bg-cover bg-center relative">
+        <div class="absolute inset-0 bg-black/50"></div>
+
+        <div class="relative z-10 max-w-screen-xl mx-auto px-6 w-full">
+            <div class="flex flex-col items-center text-center max-w-3xl mx-auto">
+                <h1 class="logo-font text-white text-6xl md:text-7xl font-bold mb-6 tracking-tight">
+                    Welcome to Alva Resto
+                </h1>
+
+                <p class="mb-12 text-lg md:text-xl text-white/90 max-w-2xl">
+                    Pull up a chair and make yourself at home. We’re serving up fresh, comforting dishes made with love
+                    and everyday ingredients. Whether you’re stopping by for a quick bite or settling in for a long
+                    catch-up with friends, we’re so glad you're here.
+                </p>
+
+                <a href="about.html"
+                    class="inline-flex items-center bg-white hover:bg-amber-400 text-slate-900 font-semibold text-lg px-10 py-4 rounded-2xl transition-all shadow-lg">
+                    Learn More
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-stone-50">
+        <div class="max-w-screen-xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-slate-900 mb-4">Discover Alva Resto</h2>
+                <div class="h-1.5 w-20 bg-amber-500 mx-auto rounded-full"></div>
+                <p class="mt-6 text-gray-600 max-w-2xl mx-auto text-lg">
+                    Explore what makes us the favorite Silog House in San Jose. From our carefully crafted menu to our
+                    cozy dining atmosphere.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+                <div
+                    class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover:shadow-xl transition-all duration-300 group">
+                    <div
+                        class="w-16 h-16 bg-amber-100 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-amber-500 transition-colors duration-300">
+                        <i
+                            class="fa-solid fa-utensils text-3xl text-amber-600 group-hover:text-white transition-colors duration-300"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-900 mb-3">Our Menu</h3>
+                    <p class="text-gray-600 mb-6">Traditional Silog favorites and modern Filipino dishes served hot and
+                        fresh daily.</p>
+                    <a href="services.html"
+                        class="inline-block text-amber-600 font-bold hover:text-amber-700 transition-colors">
+                        View Menu <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+                    </a>
+                </div>
+
+                <div
+                    class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover:shadow-xl transition-all duration-300 group">
+                    <div
+                        class="w-16 h-16 bg-amber-100 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-amber-500 transition-colors duration-300">
+                        <i
+                            class="fa-solid fa-camera-retro text-3xl text-amber-600 group-hover:text-white transition-colors duration-300"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-900 mb-3">The Vibe</h3>
+                    <p class="text-gray-600 mb-6">Take a look at our cozy ambiance at Rodriguez Street and photos of our
+                        best-selling plates.</p>
+                    <a href="gallery.html"
+                        class="inline-block text-amber-600 font-bold hover:text-amber-700 transition-colors">
+                        See Photos <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+                    </a>
+                </div>
+
+                <div
+                    class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover:shadow-xl transition-all duration-300 group">
+                    <div
+                        class="w-16 h-16 bg-amber-100 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-amber-500 transition-colors duration-300">
+                        <i
+                            class="fa-solid fa-map-location-dot text-3xl text-amber-600 group-hover:text-white transition-colors duration-300"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-900 mb-3">Find Us</h3>
+                    <p class="text-gray-600 mb-6">Located in the heart of Brgy. 8. Check our map and operating hours to
+                        plan your visit.</p>
+                    <a href="contact.html"
+                        class="inline-block text-amber-600 font-bold hover:text-amber-700 transition-colors">
+                        Get Directions <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="bg-black text-white py-12">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+
+            <div class="flex items-center justify-center gap-4 mb-6">
+                <img src="../images/Alva Logo.webp" class="h-16 w-16 rounded-full border-4 border-amber-400"
+                    alt="Alva Resto">
+                <p class="text-amber-400 font-bold text-xl md:text-2xl mb-0">ALVA RESTO SILOG HOUSE</p>
+            </div>
+
+            <!-- Address and Copyright -->
+            <p class="text-gray-400">Rodriguez Street, Brgy. 8, San Jose, Antique • Open Daily 8:00 AM - 10:00 PM</p>
+            <p class="mt-8 text-sm text-gray-500">© 2026 Alva Resto Silog House. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Flowbite cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</body>
+
+</html>

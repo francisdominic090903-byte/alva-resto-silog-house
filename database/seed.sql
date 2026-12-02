@@ -73,7 +73,7 @@ WITH seed_promos (title, subtitle, badge_text, discount_label, is_active, starts
         ),
         (
             'Super Sisig Unli Feast',
-            'Unlimited sizzling pork sisig, unlimited rice, and unlimited juice — cooked hot upon order 24/7.',
+            'Unlimited sizzling pork sisig, unlimited rice, and unlimited juice — cooked hot upon order daily (8:00 AM – 10:00 PM).',
             'MOST LOVED',
             'UNLI ₱249',
             TRUE,
@@ -81,9 +81,9 @@ WITH seed_promos (title, subtitle, badge_text, discount_label, is_active, starts
             NULL::TIMESTAMPTZ
         ),
         (
-            '24/7 Late-Night Silog & Soup Cravings',
-            'Freshly cooked Tapsilog, Sisilog, Pares Overload, and Batchoy available round-the-clock on Rodriguez St., San Jose.',
-            'OPEN 24/7',
+            'All-Day Silog & Soup Cravings',
+            'Freshly cooked Tapsilog, Sisilog, Pares Overload, and Batchoy served fresh daily from 8:00 AM – 10:00 PM on Rodriguez St., San Jose.',
+            '8AM – 10PM',
             'STARTS AT ₱40',
             TRUE,
             NOW(),

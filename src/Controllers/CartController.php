@@ -37,7 +37,30 @@ final class CartController
         $quantity = max(1, min(20, (int) ($_POST['quantity'] ?? 1)));
 
         $result = $this->cartService->add($menuItemId, $quantity);
-        flash($result['ok'] ? 'success' : 'error', $result['message']);
+        $wantsJson = str_contains((string) ($_SERVER['HTTP_ACCEPT'] ?? ''), 'application/json');
+
+        if ($wantsJson) {
+            http_response_code($result['ok'] ? 200 : 422);
+            header('Content-Type: application/json; charset=utf-8');
+            header('Cache-Control: no-store, no-cache, must-revalidate, private');
+            echo json_encode([
+                'ok' => $result['ok'],
+                'type' => $result['ok'] ? 'success' : 'error',
+                'message' => $result['message'],
+                'title' => $result['ok'] ? 'Added to Cart' : 'Notice',
+                'detail' => $result['ok']
+                    ? sprintf('Your cart now has %d %s.', cart_item_count(), cart_item_count() === 1 ? 'item' : 'items')
+                    : '',
+                'item_name' => $result['item_name'] ?? null,
+                'quantity_added' => $result['ok'] ? $quantity : 0,
+                'cart_count' => cart_item_count(),
+                'cart_url' => '/cart',
+            ], JSON_UNESCAPED_SLASHES);
+            return;
+        }
+
+        $action = $result['ok'] ? ['label' => 'View Cart', 'href' => '/cart'] : null;
+        flash($result['ok'] ? 'success' : 'error', $result['message'], $action);
         redirect_back_local('/menu');
     }
 

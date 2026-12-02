@@ -21,7 +21,7 @@ final class AuthController
 
         View::render('auth/register', [
             'title' => 'Create Account',
-            'description' => 'Create your Alva Resto customer account to order online 24/7 and track your orders.',
+            'description' => 'Create your Alva Resto customer account to order online daily (8:00 AM – 10:00 PM) and track your orders.',
         ], 'layouts/main');
     }
 

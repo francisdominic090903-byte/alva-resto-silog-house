@@ -21,7 +21,7 @@ declare(strict_types=1);
         </span>
         <h1 class="font-display text-5xl md:text-6xl font-bold mb-4 tracking-tight">Our Story</h1>
         <p class="text-lg md:text-2xl text-gray-200 max-w-2xl mx-auto">
-            Where every plate tells a story of home-cooked Filipino comfort — fresh off the stove, 24 hours a day.
+            Where every plate tells a story of home-cooked Filipino comfort — fresh off the stove daily from 8:00 AM – 10:00 PM.
         </p>
     </div>
 </section>
@@ -36,13 +36,13 @@ declare(strict_types=1);
             </h2>
             <div class="space-y-5 text-base sm:text-lg text-gray-700 leading-relaxed">
                 <p>
-                    Established in 2022 at Rodriguez Street, Brgy. 8, San Jose, Antique, Alva Resto was born from a simple dream: to serve hearty, affordable, and delicious Filipino comfort food 24 hours a day.
+                    Established in 2022 at Rodriguez Street, Brgy. 8, San Jose, Antique, Alva Resto was born from a simple dream: to serve hearty, affordable, and delicious Filipino comfort food every day from 8:00 AM – 10:00 PM.
                 </p>
                 <p>
                     We specialize in classic Lutong Bahay favorites — Silog meals, sizzling Unli Sisig, chicken Inasal, hot Pares, Batchoy, Kare-Kare, and budget-friendly 99ers Combos prepared fresh using recipes loved across generations.
                 </p>
                 <p>
-                    Whether you are a night-shift worker, student, early riser, or simply craving a warm plate at any hour, our doors and kitchen are always open.
+                    Whether you are stopping by for breakfast, a student lunch, family dinner, or evening cravings, our doors and kitchen are ready to welcome you.
                 </p>
             </div>
         </div>
@@ -86,9 +86,9 @@ declare(strict_types=1);
                         <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
                     </svg>
                 </div>
-                <h3 class="text-2xl font-bold mb-3">24/7 Service</h3>
+                <h3 class="text-2xl font-bold mb-3">Open 8:00 AM – 10:00 PM</h3>
                 <p class="text-gray-300 text-sm leading-relaxed">
-                    Open round the clock in San Jose de Buenavista — ideal for early breakfasts, family lunches, and late-night cravings.
+                    Open daily in San Jose de Buenavista — ideal for hearty breakfasts, family lunches, and warm evening dinners.
                 </p>
             </div>
 

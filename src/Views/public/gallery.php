@@ -78,7 +78,7 @@ declare(strict_types=1);
         <!-- 16 Customer & Ambiance Photos -->
         <div class="mb-8">
             <h2 class="font-display text-3xl font-bold text-[#2C1A12]">Good Food, Better Company</h2>
-            <p class="text-gray-700 mt-2">See why diners keep coming back 24/7 for the Alva Resto vibe.</p>
+            <p class="text-gray-700 mt-2">See why diners keep coming back daily from 8:00 AM – 10:00 PM for the Alva Resto vibe.</p>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">

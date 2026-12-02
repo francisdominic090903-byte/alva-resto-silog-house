@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alva Resto Silog House</title>
+    <link rel="icon" type="image/webp" href="../images/Alva Logo.webp">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .tail-container * {
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+
+        .nav-link {
+            position: relative;
+            transition: color 0.3s;
+        }
+
+        .nav-link.active::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background-color: #f59e0b;
+            /* amber-500 */
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+
+<body class="tail-container bg-[#FAF5EB]">
+
+    <!-- Navbar -->
+    <nav class="bg-black fixed w-full z-50 top-0 border-b border-amber-500">
+        <div class="max-w-screen-xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between">
+
+            <a href="home.html" class="flex items-center gap-3">
+                <img src="../images/Alva Logo.webp"
+                    class="h-14 w-14 rounded-full border-4 border-amber-400 shadow-md object-cover" alt="Alva Resto">
+                <div>
+                    <h1 class="text-white text-xl font-bold">Alva Resto</h1>
+                    <p class="text-amber-400 text-xs">Silog House</p>
+                </div>
+            </a>
+
+            <button data-collapse-toggle="navbar-menu" type="button"
+                class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-amber-500 rounded-lg md:hidden hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-amber-500"
+                aria-controls="navbar-menu" aria-expanded="false">
+                <span class="sr-only">Open main menu</span>
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+
+            <div class="hidden w-full md:block md:w-auto" id="navbar-menu">
+                <div
+                    class="flex flex-col mt-4 md:flex-row md:items-center md:gap-8 md:mt-0 text-white font-medium bg-gray-900 md:bg-transparent p-4 md:p-0 rounded-2xl border border-gray-800 md:border-0">
+                    <a href="home.html" class="block py-2 px-3 md:p-0 nav-link hover:text-amber-400">Home</a>
+                    <a href="about.html" class="block py-2 px-3 md:p-0 nav-link hover:text-amber-400">About</a>
+                    <a href="services.html" class="block py-2 px-3 md:p-0 nav-link hover:text-amber-400">Menu</a>
+                    <a href="gallery.html" class="block py-2 px-3 md:p-0 nav-link active text-amber-400">Gallery</a>
+                    <a href="contact.html" class="block py-2 px-3 md:p-0 nav-link hover:text-amber-400">Contact</a>
+                </div>
+            </div>
+
+        </div>
+    </nav>
+
+    <section class="pt-28 pb-16 bg-[#FAF5EB] min-h-screen">
+        <div class="max-w-screen-xl mx-auto px-6">
+
+            <div class="text-center mb-16">
+                <h1 class="mb-4 text-5xl md:text-6xl font-bold tracking-tight text-[#2C1A12]">Our Gallery</h1>
+                <p class="text-lg text-[#2C1A12] max-w-2xl mx-auto opacity-80">
+                    A glimpse of our delicious silog meals and the cozy atmosphere waiting for you at Alva Resto.
+                </p>
+            </div>
+
+            <div class="bg-white rounded-[3rem] p-8 md:p-12 shadow-sm border border-gray-100 mb-20">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="relative group">
+                        <span
+                            class="absolute top-6 left-6 z-10 bg-amber-500 text-white text-sm font-bold px-4 py-2 rounded-full shadow-lg">
+                            MOST LOVED ORDER
+                        </span>
+                        <img src="../menu images/Supersisig.webp" alt="Alva Special Sizzling Sisig"
+                            class="w-full h-[400px] object-cover rounded-[2rem] shadow-md transition-transform duration-500 group-hover:scale-[1.02]">
+                    </div>
+
+                    <div>
+                        <h2 class="text-3xl md:text-4xl font-bold text-[#2C1A12] mb-6">The Alva Special</h2>
+                        <p class="text-lg text-gray-700 leading-relaxed mb-6">
+                            Our signature sizzling plate is a masterclass in flavor. We use savory, finely chopped
+                            crispy pork, seasoned with our secret Alva spice blend. Served steaming hot on a cast-iron
+                            plate with fragrant garlic rice, a perfectly fried egg, and a fresh lime wedge.
+                        </p>
+                        <div class="flex items-center gap-4 text-amber-600 font-bold">
+                            <i class="fa-solid fa-fire-burner text-2xl"></i>
+                            <span>Cooked Fresh Upon Order</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-12">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                    <div>
+                        <h2 class="text-3xl font-bold text-[#2C1A12]">Good Food, Better Company</h2>
+                        <p class="text-gray-600 mt-2">See why our customers keep coming back for the Alva vibe.</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="overflow-hidden rounded-3xl shadow-sm h-72">
+                        <img src="../images/customer1.webp" alt="Customers enjoying food"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+
+                    <div class="overflow-hidden rounded-3xl shadow-sm h-72">
+                        <img src="../images/customer2.webp" alt="Group at Alva Resto"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+
+                    <div class="overflow-hidden rounded-3xl shadow-sm h-72">
+                        <img src="../images/customer3.webp" alt="Ambiance at Alva"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+
+                    <div class="overflow-hidden rounded-3xl shadow-sm h-72">
+                        <img src="../images/customer4.webp" alt="Ambiance at Alva"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+
+                    <div class="overflow-hidden rounded-3xl shadow-sm h-72">
+                        <img src="../images/customer5.webp" alt="Ambiance at Alva"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+
+                    <div class="overflow-hidden rounded-3xl shadow-sm h-72">
+                        <img src="../images/customer6.webp" alt="Ambiance at Alva"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+
+                    <div class="overflow-hidden rounded-3xl shadow-sm h-72">
+                        <img src="../images/customer7.webp" alt="Ambiance at Alva"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+
+                    <div class="overflow-hidden rounded-3xl shadow-sm h-72">
+                        <img src="../images/customer8.webp" alt="Ambiance at Alva"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+
+                    <div class="overflow-hidden rounded-3xl shadow-sm h-72">
+                        <img src="../images/customer9.webp" alt="Ambiance at Alva"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+
+                    <div class="overflow-hidden rounded-3xl shadow-sm h-72">
+                        <img src="../images/customer10.webp" alt="Ambiance at Alva"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+
+                    <div class="overflow-hidden rounded-3xl shadow-sm h-72">
+                        <img src="../images/customer11.webp" alt="Ambiance at Alva"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+
+                    <div class="overflow-hidden rounded-3xl shadow-sm h-72">
+                        <img src="../images/customer12.webp" alt="Ambiance at Alva"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+
+                    <div class="overflow-hidden rounded-3xl shadow-sm h-72">
+                        <img src="../images/customer13.webp" alt="Ambiance at Alva"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+
+                    <div class="overflow-hidden rounded-3xl shadow-sm h-72">
+                        <img src="../images/customer14.webp" alt="Ambiance at Alva"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+
+                    <div class="overflow-hidden rounded-3xl shadow-sm h-72">
+                        <img src="../images/customer15.webp" alt="Ambiance at Alva"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+
+                    <div class="overflow-hidden rounded-3xl shadow-sm h-72">
+                        <img src="../images/customer16.webp" alt="Ambiance at Alva"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!-- FOOTER -->
+    <footer class="bg-black text-white py-12">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+
+            <div class="flex items-center justify-center gap-4 mb-6">
+                <img src="../images/Alva Logo.webp" class="h-16 w-16 rounded-full border-4 border-amber-400"
+                    alt="Alva Resto">
+                <p class="text-amber-400 font-bold text-xl md:text-2xl mb-0">ALVA RESTO SILOG HOUSE</p>
+            </div>
+
+            <!-- Address and Copyright -->
+            <p class="text-gray-400">Rodriguez Street, Brgy. 8, San Jose, Antique • Open Daily 8:00 AM - 10:00 PM</p>
+            <p class="mt-8 text-sm text-gray-500">© 2026 Alva Resto Silog House. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Flowbite cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</body>
+
+</html>

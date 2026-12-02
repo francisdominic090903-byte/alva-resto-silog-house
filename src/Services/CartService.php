@@ -37,7 +37,7 @@ final class CartService
     }
 
     /**
-     * @return array{ok: bool, message: string}
+     * @return array{ok: bool, message: string, item_name?: string}
      */
     public function add(int $menuItemId, int $quantity): array
     {
@@ -56,10 +56,18 @@ final class CartService
 
         $cart = $this->getRawCart();
         $currentQty = $cart[$menuItemId] ?? 0;
-        $cart[$menuItemId] = min(50, $currentQty + min(20, $quantity));
+        $addedQty = min(20, $quantity);
+        $cart[$menuItemId] = min(50, $currentQty + $addedQty);
         $_SESSION[self::SESSION_KEY] = $cart;
 
-        return ['ok' => true, 'message' => 'Added "' . (string) $item['name'] . '" to your cart.'];
+        $itemName = (string) $item['name'];
+        $qtyPrefix = $addedQty > 1 ? $addedQty . '× ' : '';
+
+        return [
+            'ok' => true,
+            'message' => 'Added ' . $qtyPrefix . $itemName . ' to cart',
+            'item_name' => $itemName,
+        ];
     }
 
     public function update(int $menuItemId, int $quantity): void

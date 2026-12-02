@@ -93,14 +93,14 @@ final class MailService
     {
         $appUrl = rtrim((string) env('APP_URL', 'http://127.0.0.1:8000'), '/');
         $content = '<h2 style="margin:0 0 12px;color:#2C1A12;font-size:22px;">Welcome to Alva Resto, ' . e($fullname) . '!</h2>'
-            . '<p style="margin:0 0 14px;color:#4B362B;line-height:1.6;">Thank you for creating an account with <strong>Alva Resto Silog House</strong>. You can now browse our 24/7 menu, build your cart, place dine-in, pickup, or delivery orders, and track your order status anytime.</p>'
-            . '<p style="margin:0 0 20px;color:#4B362B;line-height:1.6;">Craving Tapsilog, Super Sisig, Pares, Batchoy, or 99ers Combos? Our kitchen on Rodriguez Street is always open.</p>'
+            . '<p style="margin:0 0 14px;color:#4B362B;line-height:1.6;">Thank you for creating an account with <strong>Alva Resto Silog House</strong>. You can now browse our daily menu (8:00 AM – 10:00 PM), build your cart, place dine-in, pickup, or delivery orders, and track your order status.</p>'
+            . '<p style="margin:0 0 20px;color:#4B362B;line-height:1.6;">Craving Tapsilog, Super Sisig, Pares, Batchoy, or 99ers Combos? Our kitchen on Rodriguez Street is open daily from 8:00 AM – 10:00 PM.</p>'
             . '<a href="' . e($appUrl) . '/menu" style="display:inline-block;background:#F59E0B;color:#000000;font-weight:700;text-decoration:none;padding:12px 24px;border-radius:12px;">Explore Our Menu</a>';
 
         $html = $this->wrapBrandTemplate('Welcome to Alva Resto Silog House', $content);
         $alt = "Welcome to Alva Resto Silog House, {$fullname}!\n\n"
-            . "Your customer account is now active. Browse our 24/7 menu and place orders anytime at {$appUrl}/menu.\n\n"
-            . "Alva Resto Silog House • Rodriguez Street, Brgy. 8, San Jose, Antique • Open 24/7";
+            . "Your customer account is now active. Browse our menu and place orders daily (8:00 AM – 10:00 PM) at {$appUrl}/menu.\n\n"
+            . "Alva Resto Silog House • Rodriguez Street, Brgy. 8, San Jose, Antique • Open Daily: 8:00 AM – 10:00 PM";
 
         return $this->send($toEmail, $fullname, 'Welcome to Alva Resto Silog House!', $html, $alt);
     }
@@ -258,7 +258,7 @@ final class MailService
             . '<a href="' . e($appUrl) . '/menu" style="display:inline-block;background:#F59E0B;color:#000000;font-weight:700;text-decoration:none;padding:12px 24px;border-radius:12px;">Order Online Now</a>';
 
         $html = $this->wrapBrandTemplate($subject, $content);
-        $alt = "Hi {$toName},\n\n{$message}\n\nOrder online 24/7 at {$appUrl}/menu\nAlva Resto Silog House • Rodriguez Street, Brgy. 8, San Jose, Antique";
+        $alt = "Hi {$toName},\n\n{$message}\n\nOrder online daily (8:00 AM – 10:00 PM) at {$appUrl}/menu\nAlva Resto Silog House • Rodriguez Street, Brgy. 8, San Jose, Antique";
 
         return $this->send($toEmail, $toName, $subject, $html, $alt);
     }
@@ -323,7 +323,7 @@ final class MailService
                 $mail->clearAddresses();
                 $mail->addAddress($toEmail, $this->sanitizeHeader($toName));
                 $mail->Body = $this->wrapBrandTemplate($subject, $content);
-                $mail->AltBody = "Hi {$toName},\n\n{$message}\n\nOrder online 24/7 at {$appUrl}/menu\nAlva Resto Silog House • Rodriguez Street, Brgy. 8, San Jose, Antique";
+                $mail->AltBody = "Hi {$toName},\n\n{$message}\n\nOrder online daily (8:00 AM – 10:00 PM) at {$appUrl}/menu\nAlva Resto Silog House • Rodriguez Street, Brgy. 8, San Jose, Antique";
 
                 try {
                     $mail->send();
@@ -352,11 +352,11 @@ final class MailService
             . '<div style="max-width:600px;margin:0 auto;background:#FFFFFF;border-radius:20px;overflow:hidden;border:1px solid #E7DEC8;">'
             . '<div style="background:#000000;padding:22px 28px;border-bottom:3px solid #F59E0B;">'
             . '<div style="color:#FFFFFF;font-size:20px;font-weight:800;letter-spacing:0.5px;">ALVA RESTO <span style="color:#F59E0B;">SILOG HOUSE</span></div>'
-            . '<div style="color:#D1D5DB;font-size:12px;margin-top:4px;">Rodriguez Street, Brgy. 8, San Jose, Antique • Open 24/7</div>'
+            . '<div style="color:#D1D5DB;font-size:12px;margin-top:4px;">Rodriguez Street, Brgy. 8, San Jose, Antique • Open Daily: 8:00 AM – 10:00 PM</div>'
             . '</div>'
             . '<div style="padding:28px;">' . $innerHtml . '</div>'
             . '<div style="background:#14110F;color:#9CA3AF;padding:16px 28px;font-size:12px;text-align:center;">'
-            . 'Alva Resto Silog House • Phone: 0997 612 3892 • Open 24/7'
+            . 'Alva Resto Silog House • Phone: 0997 612 3892 • Open Daily: 8:00 AM – 10:00 PM'
             . '</div>'
             . '</div></body></html>';
     }

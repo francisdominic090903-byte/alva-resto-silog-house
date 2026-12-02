@@ -20,7 +20,7 @@ declare(strict_types=1);
                     </div>
                 </div>
                 <p class="text-sm text-gray-300 leading-relaxed max-w-sm">
-                    Hearty, freshly cooked Filipino comfort food — Silog meals, Unli Sisig, Pares, Batchoy, Kare-Kare, and 99ers Combos served 24/7.
+                    Hearty, freshly cooked Filipino comfort food — Silog meals, Unli Sisig, Pares, Batchoy, Kare-Kare, and 99ers Combos served daily from 8:00 AM – 10:00 PM.
                 </p>
             </div>
 
@@ -39,7 +39,7 @@ declare(strict_types=1);
                 <h2 class="text-sm font-semibold uppercase tracking-wider text-amber-400 mb-3">Visit &amp; Connect</h2>
                 <ul class="space-y-2.5 text-sm text-gray-300">
                     <li>Rodriguez Street, Brgy. 8, San Jose de Buenavista, Antique 5700</li>
-                    <li>Hours: <span class="text-amber-300 font-semibold">Open 24/7</span></li>
+                    <li>Hours: <span class="text-amber-300 font-semibold">8:00 AM – 10:00 PM Daily</span></li>
                     <li>
                         Phone:
                         <a href="tel:09976123892" class="text-white hover:text-amber-400 font-medium transition-colors py-1 inline-block">
@@ -66,7 +66,7 @@ declare(strict_types=1);
 
         <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-400">
             <p>&copy; <?= date('Y') ?> Alva Resto Silog House. All Rights Reserved.</p>
-            <p>Rodriguez Street, Brgy. 8, San Jose, Antique • Always Open 24/7</p>
+            <p>Rodriguez Street, Brgy. 8, San Jose, Antique • Open Daily: 8:00 AM – 10:00 PM</p>
         </div>
     </div>
 </footer>

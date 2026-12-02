@@ -23,7 +23,7 @@ if ($queryArgs !== []) {
 ?>
 <section class="py-12 bg-[#2C1A12] text-white border-b border-amber-500/30">
     <div class="max-w-screen-xl mx-auto px-4 sm:px-6 text-center">
-        <p class="text-amber-400 text-xs font-bold uppercase tracking-widest mb-2">Freshly Cooked 24/7</p>
+        <p class="text-amber-400 text-xs font-bold uppercase tracking-widest mb-2">Freshly Cooked Daily • 8:00 AM – 10:00 PM</p>
         <h1 class="font-display text-4xl md:text-5xl font-bold tracking-tight">Our Menu</h1>
         <p class="mt-3 text-amber-200 text-base sm:text-lg max-w-2xl mx-auto">
             Tasty • Fresh • Made with Love in San Jose, Antique
@@ -193,7 +193,7 @@ if ($queryArgs !== []) {
                         </div>
 
                         <?php if ($available): ?>
-                            <form action="/cart/add" method="POST" class="flex items-center gap-2">
+                            <form action="/cart/add" method="POST" data-cart-add-form class="flex items-center gap-2">
                                 <?= csrf_field() ?>
                                 <input type="hidden" name="menu_item_id" value="<?= (int) $item['id'] ?>">
                                 <input type="hidden" name="return_to" value="<?= e($currentReturnUrl) ?>">
@@ -207,7 +207,7 @@ if ($queryArgs !== []) {
                                        class="w-20 px-3 py-2.5 min-h-[44px] rounded-xl border border-gray-500 text-center text-sm font-semibold focus:border-[#2C1A12] focus:ring-2 focus:ring-[#2C1A12]">
                                 <button type="submit"
                                         aria-label="Add <?= e((string) $item['name']) ?> to cart"
-                                        class="flex-1 py-2.5 px-4 min-h-[44px] rounded-xl bg-[#2C1A12] hover:bg-amber-500 hover:text-black text-white font-semibold text-sm transition-colors">
+                                        class="alva-btn-press flex-1 py-2.5 px-4 min-h-[44px] rounded-xl bg-[#2C1A12] hover:bg-amber-500 hover:text-black text-white font-semibold text-sm">
                                     Add to Cart
                                 </button>
                             </form>

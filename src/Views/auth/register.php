@@ -12,7 +12,7 @@ declare(strict_types=1);
                  class="w-16 h-16 mx-auto rounded-full border-2 border-amber-400 object-cover mb-4">
             <p class="text-amber-800 text-xs font-bold uppercase tracking-widest mb-1">Join Alva Resto</p>
             <h1 class="font-display text-3xl font-bold text-[#2C1A12]">Create Account</h1>
-            <p class="text-sm text-gray-700 mt-2">Order 24/7 for dine-in, pickup, or delivery across San Jose, Antique.</p>
+            <p class="text-sm text-gray-700 mt-2">Order daily (8:00 AM – 10:00 PM) for dine-in, pickup, or delivery across San Jose, Antique.</p>
         </div>
 
         <p class="text-xs text-gray-700 mb-5">

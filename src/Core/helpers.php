@@ -75,28 +75,76 @@ function client_ip(): string
  */
 function redirect(string $path, int $status = 302): never
 {
+    if (session_status() === PHP_SESSION_ACTIVE) {
+        session_write_close();
+    }
     header('Location: ' . $path, true, $status);
     exit;
 }
 
 /**
  * Store a flash notification in the session.
+ *
+ * @param array{label: string, href: string}|null $action
  */
-function flash(string $type, string $message): void
+function flash(string $type, string $message, ?array $action = null): void
 {
     if (session_status() !== PHP_SESSION_ACTIVE) {
         return;
     }
-    $_SESSION['_flashes'][] = [
+    $entry = [
         'type' => $type,
         'message' => $message,
     ];
+    if (
+        $action !== null
+        && isset($action['label'], $action['href'])
+        && is_string($action['label'])
+        && is_string($action['href'])
+        && $action['label'] !== ''
+        && is_safe_local_path($action['href'])
+    ) {
+        $entry['action'] = [
+            'label' => $action['label'],
+            'href' => $action['href'],
+        ];
+    }
+    $_SESSION['_flashes'][] = $entry;
+}
+
+/**
+ * Derive a short modal title for a flash notification.
+ */
+function flash_title(string $type, string $message): string
+{
+    if ($type === 'error') {
+        return 'Notice';
+    }
+    if ($type === 'success') {
+        if (stripos($message, 'added') === 0 && stripos($message, 'cart') !== false) {
+            return 'Added to Cart';
+        }
+        if (stripos($message, 'order') === 0 && stripos($message, 'placed') !== false) {
+            return 'Order Placed';
+        }
+        if (stripos($message, 'message received') === 0) {
+            return 'Message Sent';
+        }
+        if (stripos($message, 'welcome back') === 0) {
+            return 'Signed In';
+        }
+        if (stripos($message, 'account created') === 0) {
+            return 'Account Created';
+        }
+        return 'Success';
+    }
+    return 'Update';
 }
 
 /**
  * Pop and return all pending flash notifications.
  *
- * @return array<int, array{type: string, message: string}>
+ * @return array<int, array{type: string, message: string, action?: array{label: string, href: string}}>
  */
 function get_flashes(): array
 {

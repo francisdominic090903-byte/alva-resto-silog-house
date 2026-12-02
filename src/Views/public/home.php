@@ -25,7 +25,7 @@ declare(strict_types=1);
         <div class="max-w-3xl mx-auto text-center">
             <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-400/15 border border-amber-400/40 text-amber-300 text-xs sm:text-sm font-semibold tracking-wide uppercase mb-6">
                 <span class="w-2 h-2 rounded-full bg-amber-400"></span>
-                Open 24/7 • Rodriguez St., Brgy. 8, San Jose, Antique
+                Open Daily: 8:00 AM – 10:00 PM • Rodriguez St., Brgy. 8, San Jose, Antique
             </span>
 
             <h1 class="font-display text-white text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-tight mb-6">
@@ -33,7 +33,7 @@ declare(strict_types=1);
             </h1>
 
             <p class="text-base sm:text-xl text-gray-200 leading-relaxed max-w-2xl mx-auto mb-10">
-                Pull up a chair and make yourself at home. Freshly cooked Lutong Bahay Silog meals, sizzling Sisig, Pares, Batchoy, and 99ers Combos — served hot around the clock.
+                Pull up a chair and make yourself at home. Freshly cooked Lutong Bahay Silog meals, sizzling Sisig, Pares, Batchoy, and 99ers Combos — served hot daily from 8:00 AM – 10:00 PM.
             </p>
 
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -46,7 +46,7 @@ declare(strict_types=1);
                 </a>
                 <a href="/about"
                    class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 min-h-[48px] rounded-2xl bg-white/10 hover:bg-white/20 text-white border border-white/25 font-semibold text-base backdrop-blur-sm transition-colors">
-                    Our 24/7 Story
+                    Our Story
                 </a>
             </div>
         </div>
@@ -153,14 +153,14 @@ declare(strict_types=1);
                             <p class="text-sm text-gray-600 leading-relaxed mb-5"><?= e((string) $item['description']) ?></p>
                         </div>
 
-                        <form action="/cart/add" method="POST">
+                        <form action="/cart/add" method="POST" data-cart-add-form>
                             <?= csrf_field() ?>
                             <input type="hidden" name="menu_item_id" value="<?= (int) $item['id'] ?>">
                             <input type="hidden" name="quantity" value="1">
                             <input type="hidden" name="return_to" value="/">
                             <button type="submit"
                                     aria-label="Add <?= e((string) $item['name']) ?> to cart"
-                                    class="w-full py-3 px-4 min-h-[44px] rounded-xl bg-[#2C1A12] hover:bg-amber-500 hover:text-black text-white font-semibold text-sm transition-colors">
+                                    class="alva-btn-press w-full py-3 px-4 min-h-[44px] rounded-xl bg-[#2C1A12] hover:bg-amber-500 hover:text-black text-white font-semibold text-sm">
                                 Add to Cart
                             </button>
                         </form>
@@ -236,7 +236,7 @@ declare(strict_types=1);
             <h2 class="font-display text-3xl sm:text-4xl font-bold text-[#2C1A12] mb-3">Discover Alva Resto</h2>
             <div class="h-1.5 w-20 bg-amber-500 mx-auto rounded-full"></div>
             <p class="mt-5 text-gray-600 max-w-2xl mx-auto text-base sm:text-lg">
-                What makes us a favorite 24/7 Silog House in San Jose de Buenavista — from sizzling cast-iron plates to warm late-night hospitality.
+                What makes us a favorite Silog House in San Jose de Buenavista — from sizzling cast-iron plates to warm Filipino hospitality.
             </p>
         </div>
 
@@ -247,8 +247,8 @@ declare(strict_types=1);
                         <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2m6-2a10 10 0 11-20 0 10 10 0 0120 0z"/>
                     </svg>
                 </div>
-                <h3 class="text-xl font-bold text-[#2C1A12] mb-2">Open 24/7</h3>
-                <p class="text-gray-600 text-sm leading-relaxed mb-5">Always ready for early risers, students, BPO/night-shift workers, and midnight cravings.</p>
+                <h3 class="text-xl font-bold text-[#2C1A12] mb-2">Open 8:00 AM – 10:00 PM</h3>
+                <p class="text-gray-600 text-sm leading-relaxed mb-5">Ready daily for morning breakfasts, student lunches, family dinners, and evening cravings.</p>
                 <a href="/about" class="text-sm font-bold text-amber-700 hover:text-amber-800">Read Our Story &rarr;</a>
             </div>
 
