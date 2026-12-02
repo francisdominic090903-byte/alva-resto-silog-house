@@ -45,7 +45,7 @@ $metaDescription = isset($description) && is_string($description) && $descriptio
             }
         };
     </script>
-    <link rel="stylesheet" href="/assets/css/alva.css">
+    <link rel="stylesheet" href="<?= e(asset_url('/assets/css/alva.css')) ?>">
 </head>
 <body class="bg-[#FAF5EB] text-[#2C1A12] min-h-screen flex flex-col antialiased">
     <?php require __DIR__ . '/partials/navbar.php'; ?>
@@ -58,6 +58,6 @@ $metaDescription = isset($description) && is_string($description) && $descriptio
     </div>
 
     <?php require __DIR__ . '/partials/footer.php'; ?>
-    <script src="/assets/js/app.js" defer></script>
+    <script src="<?= e(asset_url('/assets/js/app.js')) ?>" defer></script>
 </body>
 </html>

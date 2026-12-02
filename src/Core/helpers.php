@@ -240,3 +240,47 @@ function redirect_back_local(string $fallback = '/'): never
     }
     redirect($fallback);
 }
+
+/**
+ * Append a cache-busting version query parameter using filemtime() with a Vercel-safe fallback.
+ */
+function asset_url(string $path): string
+{
+    $normalized = '/' . ltrim($path, '/');
+    $baseDir = defined('APP_ROOT') ? APP_ROOT : dirname(__DIR__, 2);
+
+    $candidates = [
+        $baseDir . '/public' . $normalized,
+    ];
+    $docRoot = $_SERVER['DOCUMENT_ROOT'] ?? '';
+    if (is_string($docRoot) && $docRoot !== '') {
+        $candidates[] = rtrim($docRoot, '/\\') . $normalized;
+    }
+
+    $version = null;
+    foreach ($candidates as $filePath) {
+        if (is_file($filePath)) {
+            $mtime = @filemtime($filePath);
+            if ($mtime !== false) {
+                $version = (string) $mtime;
+                break;
+            }
+        }
+    }
+
+    if ($version === null) {
+        $deployRef = env('VERCEL_GIT_COMMIT_SHA') ?? env('VERCEL_DEPLOYMENT_ID');
+        if ($deployRef !== null && $deployRef !== '') {
+            $version = substr(preg_replace('/[^a-zA-Z0-9_-]/', '', $deployRef) ?? '', 0, 12);
+        }
+    }
+
+    if ($version === null || $version === '') {
+        $entryFile = $baseDir . '/api/index.php';
+        $entryMtime = is_file($entryFile) ? @filemtime($entryFile) : false;
+        $version = $entryMtime !== false ? (string) $entryMtime : '1';
+    }
+
+    $separator = str_contains($normalized, '?') ? '&' : '?';
+    return $normalized . $separator . 'v=' . $version;
+}
